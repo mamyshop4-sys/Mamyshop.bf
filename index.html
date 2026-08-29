@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Mamy Shop — vêtements, ensembles et chaussures pour enfants. Commande par WhatsApp." />
+  <meta name="theme-color" content="#171717" />
+  <title>Mamy Shop — Boutique enfants</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="top">✨ Mamy Shop — La mode des enfants, avec style et simplicité</div>
+
+  <header>
+    <div class="nav">
+      <img class="logo" src="/assets/logo.png" alt="Logo Mamy Shop" />
+
+      <nav aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#boutique">Boutique</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="openCartBtn" class="cart-btn" type="button" aria-controls="cartDrawer" aria-expanded="false">
+        🛒 Panier (<span id="count" aria-live="polite" aria-atomic="true">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-box">
+        <div>
+          <h1>Bienvenue chez <span>Mamy Shop</span></h1>
+          <p>Découvrez nos vêtements, ensembles et chaussures pour enfants.</p>
+          <div class="cta">
+            <a class="primary" href="https://wa.me/22677502309" target="_blank" rel="noopener noreferrer">💬 Commander sur WhatsApp</a>
+            <a class="secondary" href="#boutique">Découvrir la boutique</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="boutique">
+      <h2>Nos nouveautés</h2>
+      <div class="grid">
+
+        <!-- PHOTO 1 -->
+        <article class="card">
+          <div class="pic">
+            <img loading="lazy" src="/assets/product1.jpg" alt="Ensemble élégant pour enfant — couleur neutre" />
+          </div>
+          <div class="body">
+            <h3>Ensemble élégant</h3>
+            <p>Disponible selon les tailles en stock.</p>
+            <button class="order" type="button" data-name="Ensemble élégant" data-image="/assets/product1.jpg">Ajouter au panier</button>
+          </div>
+        </article>
+
+        <!-- PHOTO 2 -->
+        <article class="card">
+          <div class="pic">
+            <img loading="lazy" src="/assets/product2.jpg" alt="Ensemble chic pour enfant — vue avant" />
+          </div>
+          <div class="body">
+            <h3>Ensemble chic</h3>
+            <p>Contactez-nous pour connaître les tailles disponibles.</p>
+            <button class="order" type="button" data-name="Ensemble chic" data-image="/assets/product2.jpg">Ajouter au panier</button>
+          </div>
+        </article>
+
+        <!-- PHOTO 3 -->
+        <article class="card">
+          <div class="pic">
+            <img loading="lazy" src="/assets/product3.jpg" alt="Nouvel ensemble pour enfant — couleurs vives" />
+          </div>
+          <div class="body">
+            <h3>Nouvel ensemble</h3>
+            <p>Tailles communiquées après contact WhatsApp.</p>
+            <button class="order" type="button" data-name="Nouvel ensemble" data-image="/assets/product3.jpg">Ajouter au panier</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Chat widget trigger -->
+    <button id="chatToggle" class="chat-toggle" aria-controls="chatDrawer" aria-expanded="false">💬 Assistant</button>
+
+    <!-- Chat Drawer -->
+    <aside id="chatDrawer" class="chat-drawer" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="chat-header">
+        <h3>Assistant Mamy Shop</h3>
+        <button id="closeChat" aria-label="Fermer">×</button>
+      </div>
+      <div id="chatLog" class="chat-log" aria-live="polite"></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Posez une question au sujet des tailles, disponibilités, ou aidez-moi à commander" required />
+        <button type="submit">Envoyer</button>
+      </form>
+    </aside>
+
+  </main>
+
+  <footer id="contact">
+    <h2>Mamy Shop</h2>
+    <p>Pour commander ou connaître les tailles disponibles, écrivez-nous directement sur WhatsApp.</p>
+    <p>📱 +226 77502309<br>📱 +226 78168272</p>
+    <a class="wa" href="https://wa.me/22677502309" target="_blank" rel="noopener noreferrer">💬 Nous écrire sur WhatsApp</a>
+  </footer>
+
+  <!-- PANIER -->
+  <div class="overlay" id="overlay">
+    <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" tabindex="-1">
+      <div class="drawer-head">
+        <h2 id="cartTitle">🛒 Mon panier</h2>
+        <button class="close" id="closeCartBtn" type="button" aria-label="Fermer le panier">×</button>
+      </div>
+
+      <div id="cartItems" aria-live="polite"></div>
+
+      <div class="checkout">
+        <p id="empty">Votre panier est vide.</p>
+        <button id="sendWhatsAppBtn" type="button">Commander sur WhatsApp</button>
+        <div class="note">Les tailles et disponibilités seront confirmées après votre message WhatsApp.</div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

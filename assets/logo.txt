@@ -1,0 +1,2 @@
+Placeholder image — logo
+You should replace this file with a real logo image (PNG/JPG) named logo.png.

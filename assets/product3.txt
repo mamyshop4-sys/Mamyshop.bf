@@ -1,0 +1,2 @@
+Placeholder product image 3
+Replace with assets/product3.jpg
